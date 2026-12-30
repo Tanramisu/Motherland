@@ -2,7 +2,7 @@
 
 English｜[中文](README.zh-CN.md)
 
-The documentation and engineering baseline for all of my repositories. It governs six things: how documents are created, how they are written, how they are changed and deleted, how to tell whether a set is complete, and which language a module is written in, and shared engineering correctness and delivery principles.
+The documentation and engineering baseline for all of my repositories. It governs seven things: how documents are created, how they are written, how they are changed and deleted, how to tell whether a set is complete, and which language a module is written in, shared engineering correctness and delivery principles, and the higher-level purpose and collaboration principles of AI-led development.
 
 The primary reader is the agent — the one actually editing the docs — and secondarily a human coming back six months later. That decides a few things: agents retrieve by filename and keyword, not by walking directories; an agent reads only the passage it grabbed, never the sentence you didn't write; and it copies port numbers, paths, and defaults from documents verbatim, without verifying them. So every criterion here must be decidable on the spot, and every template must be directly copyable.
 
@@ -25,6 +25,10 @@ Finally, ask me: should I set up a scheduled task that runs every 24 hours and t
 **Precedence.** Criteria > templates > examples. When a criterion changes, templates follow in the same batch; examples may lag a step, because they only illustrate.
 
 This section records judgment formed from running several repositories this way; it has no controlled experiment behind it.
+
+## First principles of AI development
+
+Read [AI development first principles](docs/ai-development-principles.md) before choosing an architecture, making a plan, or delegating work. The engineering rules implement these principles; shipping more features or consuming more tokens is not the goal.
 
 ## The seven main criteria
 
@@ -78,6 +82,7 @@ Each template's opening comment says who the reader is, what belongs, and what t
 | Which sentence to cut, which information must not be cut | [`docs/what-good-means.md`](docs/what-good-means.md) |
 | Keep or delete an old document | [`docs/lifecycle.md`](docs/lifecycle.md) |
 | See real good and bad examples | [`docs/examples.md`](docs/examples.md) |
+| How AI-led development should be directed, delegated and validated | [`docs/ai-development-principles.md`](docs/ai-development-principles.md) |
 | Which language an agent writes code in; code correctness, concurrency, persistence, performance, and real validation | [`docs/language-rules.md`](docs/language-rules.md) |
 | Publishing a repository as open source | [`docs/open-source.md`](docs/open-source.md) |
 

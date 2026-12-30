@@ -2,7 +2,7 @@
 
 English｜[中文](README.zh-CN.md)
 
-The documentation and engineering baseline for all of my repositories. It governs five things: how documents are created, how they are written, how they are changed and deleted, how to tell whether a set is complete, and which language a module is written in, and shared engineering correctness and delivery principles.
+The documentation and engineering baseline for all of my repositories. It governs six things: how documents are created, how they are written, how they are changed and deleted, how to tell whether a set is complete, and which language a module is written in, and shared engineering correctness and delivery principles.
 
 The primary reader is the agent — the one actually editing the docs — and secondarily a human coming back six months later. That decides a few things: agents retrieve by filename and keyword, not by walking directories; an agent reads only the passage it grabbed, never the sentence you didn't write; and it copies port numbers, paths, and defaults from documents verbatim, without verifying them. So every criterion here must be decidable on the spot, and every template must be directly copyable.
 

@@ -12,7 +12,7 @@
 | 蓝图 | [`blueprint.md`](blueprint.md) | 目标形态、验收判据、差距表 |
 | 生死 | [`lifecycle.md`](lifecycle.md) | 旧文档什么时候改、什么时候删 |
 | 实例 | [`examples.md`](examples.md) | 真实仓库里的好与坏 |
-| 编程语言 | [`language-rules.md`](language-rules.md) | agent 写代码用哪种语言、怎么写；只约束 agent，不约束人 |
+| 编程语言 | [`language-rules.md`](language-rules.md) | agent 写代码用哪种语言、怎么保证正确性、并发、持久化、性能和真实交付；只约束 agent，不约束人 |
 | 出版 | [`open-source.md`](open-source.md) | 自用仓库公开给陌生人时，内容、历史、元数据和文档要改成什么样 |
 
 ## 用法

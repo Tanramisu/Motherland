@@ -2,6 +2,10 @@
 
 这个仓库定义文档怎么建、怎么写、怎么改。动手之前读 [`README.md`](README.md)，再按下面顺序读对应规范。
 
+## 上位原则
+
+所有新项目先读 [AI 开发第一原则](docs/ai-development-principles.md)，再按工程与文档规范落实。
+
 ## 语言
 
 这个仓库是文档仓库，没有主体代码。所有新代码仓库的编程语言与通用工程正确性规则在这里：[`docs/language-rules.md`](docs/language-rules.md)。

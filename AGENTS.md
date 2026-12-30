@@ -4,7 +4,7 @@
 
 ## 语言
 
-这个仓库是文档仓库，没有主体代码。语言规则本身在这里：[`docs/language-rules.md`](docs/language-rules.md)。
+这个仓库是文档仓库，没有主体代码。所有新代码仓库的编程语言与通用工程正确性规则在这里：[`docs/language-rules.md`](docs/language-rules.md)。
 
 ## 顺序
 

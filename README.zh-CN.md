@@ -2,7 +2,7 @@
 
 [English](README.md)｜中文
 
-全部仓库的文档与工程基准。管六件事：文档怎么建、怎么写、怎么改和删、怎么判断齐不齐，以及一个模块用什么语言写、通用工程正确性与真实交付原则。
+全部仓库的文档与工程基准。管七件事：文档怎么建、怎么写、怎么改和删、怎么判断齐不齐，以及一个模块用什么语言写、通用工程正确性与真实交付原则，以及 AI 自主开发的上位目标与协作原则。
 
 读者主要是 agent（动笔改文档的那个），其次是半年后回来的人。这决定了几件事：agent 按文件名和关键词检索，不顺着目录走；它只读抓到的那一段，读不到你没写的那句；它会原样复制文档里的端口号、路径和默认值，而且不会核验。所以每条判据都要能当场判定，每份模板都要能直接抄。
 
@@ -25,6 +25,10 @@
 **优先级。** 判据 > 模板 > 示例。判据改了，模板同批跟上；示例可以晚一步，因为它只是示意。
 
 这一节是按几个仓库的实际运行写的判断，没有对照实验支撑。
+
+## AI 开发第一原则
+
+开展架构设计、计划、委派或验收前，先读 [AI 开发第一原则](docs/ai-development-principles.md)。工程机制服务于真实目标；功能数量、token 与工作轮次都不是产出。
 
 ## 七条主判据
 
@@ -78,6 +82,7 @@
 | 哪句该删、哪条信息不能删 | [`docs/what-good-means.md`](docs/what-good-means.md) |
 | 旧文档该留该删 | [`docs/lifecycle.md`](docs/lifecycle.md) |
 | 想看真实的好和坏 | [`docs/examples.md`](docs/examples.md) |
+| AI 开发为什么做、怎样分工与验收 | [`docs/ai-development-principles.md`](docs/ai-development-principles.md) |
 | agent 写代码用哪种语言、怎么保证正确性、并发、持久化、性能和真实验收 | [`docs/language-rules.md`](docs/language-rules.md) |
 | 把自用仓库公开发布 | [`docs/open-source.md`](docs/open-source.md) |
 

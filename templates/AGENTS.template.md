@@ -22,7 +22,7 @@
 
 ## 工程与语言
 
-遵循 [Motherland 编程语言与工程规则](https://github.com/Tanramisu/Motherland/blob/main/docs/language-rules.md)。
+先读 [Motherland AI 开发第一原则](https://github.com/Tanramisu/Motherland/blob/main/docs/ai-development-principles.md)，再遵循 [Motherland 编程语言与工程规则](https://github.com/Tanramisu/Motherland/blob/main/docs/language-rules.md)。
 - <主体语言、短脚本用途、实际检查入口、本仓特有的正确性/状态/并发不变量；只写适用内容，不复述通用规则。>
 
 ## 命令

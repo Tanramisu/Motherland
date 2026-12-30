@@ -4,6 +4,7 @@
 
 | 层 | 文件 | 解决的问题 |
 |---|---|---|
+| 上位原则 | [`ai-development-principles.md`](ai-development-principles.md) | 目的、人与 AI 分工、行动、验证、因果与长期演进 |
 | 判据 | [`what-good-means.md`](what-good-means.md) | 什么算好，哪些句子一定有问题 |
 | 类型 | [`doc-types.md`](doc-types.md) | 十种文档各写什么、写多长、放哪 |
 | 结构 | [`structure.md`](structure.md) | 目录骨架、命名、什么时候拆、索引 |
@@ -17,7 +18,7 @@
 
 ## 用法
 
-改一个仓库的文档，顺序是：
+开发和协作先读 [AI 开发第一原则](ai-development-principles.md)。改一个仓库的文档，顺序是：
 
 1. 读那个仓库的根 `README.md` 和 `AGENTS.md`，确认它自己的规则。
 2. 用 [`archetypes.md`](archetypes.md) 判定它属于哪种原型，确定要建哪些目录。
@@ -32,5 +33,5 @@
 - 判据要能当场判定。「文档应当清晰」没法执行，「每个目录的 README 列出其中每个文件的一句话定位」可以。
 - 例子来自真实仓库，带路径。编出来的例子会被当成规矩套用，然后套错。
 - 同一条规范只写在一个文件里，其余位置只放链接（判据见 [`what-good-means.md`](what-good-means.md) 系统级第 4 条）。
-- 加文件前先确认现有文件装不下（硬规则见 [`AGENTS.md`](../AGENTS.md)）。这套规范已经十份，没人读得完，别轻易写第十一份。两个例外：`language-rules.md` 回答的不是写文档的问题，是「这个模块该用什么写、agent 怎么写法」；`open-source.md` 回答的是把仓库公开给陌生人的问题。两个都装不进任何一份文档规范。
+- 加文件前先确认现有文件装不下（硬规则见 [`AGENTS.md`](../AGENTS.md)）。不同职责各有一份规范，不轻易新增。非文档写作的独立规范包括 `ai-development-principles.md`（上位目的、决策与真实交付），以及：`language-rules.md` 回答的不是写文档的问题，是「这个模块该用什么写、agent 怎么写法」；`open-source.md` 回答的是把仓库公开给陌生人的问题。两个都装不进任何一份文档规范。
 - 规范只定义形状，不定义任何具体仓库的内容。

@@ -2,7 +2,7 @@
 
 English｜[中文](README.zh-CN.md)
 
-The documentation and engineering baseline for all of my repositories. It governs five things: how documents are created, how they are written, how they are changed and deleted, how to tell whether a set is complete, and which language a module is written in.
+The documentation and engineering baseline for all of my repositories. It governs five things: how documents are created, how they are written, how they are changed and deleted, how to tell whether a set is complete, and which language a module is written in, and shared engineering correctness and delivery principles.
 
 The primary reader is the agent — the one actually editing the docs — and secondarily a human coming back six months later. That decides a few things: agents retrieve by filename and keyword, not by walking directories; an agent reads only the passage it grabbed, never the sentence you didn't write; and it copies port numbers, paths, and defaults from documents verbatim, without verifying them. So every criterion here must be decidable on the spot, and every template must be directly copyable.
 
@@ -78,7 +78,7 @@ Each template's opening comment says who the reader is, what belongs, and what t
 | Which sentence to cut, which information must not be cut | [`docs/what-good-means.md`](docs/what-good-means.md) |
 | Keep or delete an old document | [`docs/lifecycle.md`](docs/lifecycle.md) |
 | See real good and bad examples | [`docs/examples.md`](docs/examples.md) |
-| Which language an agent writes code in, and how | [`docs/language-rules.md`](docs/language-rules.md) |
+| Which language an agent writes code in; code correctness, concurrency, persistence, performance, and real validation | [`docs/language-rules.md`](docs/language-rules.md) |
 | Publishing a repository as open source | [`docs/open-source.md`](docs/open-source.md) |
 
 ## Out of scope
@@ -86,7 +86,7 @@ Each template's opening comment says who the reader is, what belongs, and what t
 - **What each repository's documents say.** This baseline gives shapes; content belongs to that repository.
 - **Code structure, symbols, call graphs.** That is the live state of `codebase-memory-mcp`; copied into a document it is stale tomorrow. A CODEMAP says where to start reading, not a symbol index.
 - **A repository index.** Which repository lives where and whether a local checkout exists: see [`REPOS.md`](REPOS.md).
-- **Pushing rules into other repositories.** The rules here govern only this repository.
+- **Changing other repositories without a propagation request.** Apply the shared engineering baseline to new repositories; propagate changes to existing repositories when the maintainer requests it.
 
 ## Credentials
 
